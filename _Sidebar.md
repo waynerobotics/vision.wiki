@@ -1,5 +1,5 @@
 ## [Introduction](https://github.com/waynerobotics/vision/wiki)
-## [Meetings and Plan](https://github.com/waynerobotics/vision/wiki/Strategy)
+## [Meetings and Plan](https://github.com/waynerobotics/vision/wiki/Schedule)
 ## Software
 * ### [Image Processing](https://github.com/waynerobotics/vision/wiki/Image-processing)
     * ### Lane Detection
