@@ -11,13 +11,13 @@ We are a small team of engineering students comprising of both undergraduate and
 
 # Robots
 
-1. ## Joy (Ground Rover)
+## 1. Joy (Ground Rover)
 
 Semi-Autonomous ground rover developed for the international ground vehicle competition 2019. Features a visual processing unit and a robust sensor suite. Capable of simultaneous localizing and mapping of both indoor and outdoor environments.
 
 ![Joy](http://waynerobotics.org/img/nnamdi-monwe.jpg)
 
-2. ## Veronica (Ground Rover)
+## 2. Veronica (Ground Rover)
 
 Veronica is a second generation fully autonomous ground rover developed by WSU robotics. She is capable of unmanned navigation, obstacle avoidance, mapping, and has a top speed of 5 mph. Her GPS system is capable of localizing within 2.5cm anywhere on the globe. She is currently being developed and is expected to be fully operational by end of 2020.
 
