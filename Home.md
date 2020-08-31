@@ -8,3 +8,17 @@ The IGVC competition is centered around building the next generation of off-road
 We are a small team of engineering students comprising of both undergraduate and graduate level students. We encompass a wide variety of disciplines ranging from Computer Science to Biomedical Engineering, each bringing a unique perspectives to our work. We share a common interest in problem solving, particularly solving issues with the aid of robotic systems.
 
 ![Auto-Nav team at the competition](http://waynerobotics.org/img/team.jpg)
+
+# Robots
+
+1. ## Joy (Ground Rover)
+
+Semi-Autonomous ground rover developed for the international ground vehicle competition 2019. Features a visual processing unit and a robust sensor suite. Capable of simultaneous localizing and mapping of both indoor and outdoor environments.
+
+![Joy](http://waynerobotics.org/img/nnamdi-monwe.jpg)
+
+2. ## Veronica (Ground Rover)
+
+Veronica is a second generation fully autonomous ground rover developed by WSU robotics. She is capable of unmanned navigation, obstacle avoidance, mapping, and has a top speed of 5 mph. Her GPS system is capable of localizing within 2.5cm anywhere on the globe. She is currently being developed and is expected to be fully operational by end of 2020.
+
+![Veronica](http://waynerobotics.org/img/veronica.jpg)
