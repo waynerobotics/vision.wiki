@@ -5,6 +5,10 @@
     * ### Lane Detection
     * ### Pothole Detection
     * ### Barrel Detection
+* ### Localization
+* ### SLAM
+* ### Path Planning
+* ### Recovery Behaviours
 ## Mechanical
 ## Electrical
 ## Testing
