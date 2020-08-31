@@ -2,8 +2,9 @@
 ## [Meetings and Plan](https://github.com/waynerobotics/vision/wiki/Strategy)
 ## Software
 * ### [Image Processing](https://github.com/waynerobotics/vision/wiki/Image-processing)
-* ### Pothole Detection
-* ### Barrel Detection
+    * ### Lane Detection
+    * ### Pothole Detection
+    * ### Barrel Detection
 ## Mechanical
 ## Electrical
 ## Testing
