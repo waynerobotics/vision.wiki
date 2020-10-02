@@ -1,1 +1,1 @@
-![Class Diagram](https://rb.gy/efbypq)
+![Class Diagram](/media/class_diag.jpg)
