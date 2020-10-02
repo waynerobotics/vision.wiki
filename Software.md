@@ -1,1 +1,1 @@
-![Class Diagram](/media/class_diag.jpg)
+![](https://github.com/waynerobotics/vision/blob/master/media/class_diag.jpg)
