@@ -58,6 +58,3 @@ This menu option will be used to determine the health status of all the critical
 
 This menu option will be used to quit all active robot operations. Uses '-9' (SIGKILL) flag so all nodes including roscore terminate immediately but will keep the GUI open so that other processes can be relaunched.
 
-
-[![](https://github.com/waynerobotics/vision/blob/master/media/class_diag_lane_pid.jpg)]()
-[![](https://github.com/waynerobotics/vision/blob/master/media/class_diag_.jpg)]()
